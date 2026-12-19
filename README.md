@@ -120,20 +120,61 @@ class SayedAsadullah:
 
 <div align="center">
 
-### 📈 Skills Overview
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=130&section=header&text=Shinobi%20Stat%20Sheet&fontSize=38&fontColor=ffffff&animation=fadeIn)
 
-| Skill | Level | Proficiency |
-|-------|-------|-------------|
-| **Python Programming** | ████████████████████ | 90% |
-| **Statistical Analysis** | ██████████████████░░ | 85% |
-| **Data Visualization** | ██████████████████░░ | 85% |
-| **Problem Solving** | ████████████████████ | 90% |
-| **Machine Learning** | ████████████████░░░░ | 80% |
-| **Power BI & Excel** | ████████████████░░░░ | 80% |
-| **SQL & Databases** | ███████████████░░░░░ | 75% |
+![Class](https://img.shields.io/badge/Class-Data%20Ninja-ff6f00?style=for-the-badge)
+![Overall Rank](https://img.shields.io/badge/Overall%20Rank-Jonin%20A%20Rank-e63946?style=for-the-badge)
+![Jutsu Mastered](https://img.shields.io/badge/Jutsu%20Mastered-16-7b2cbf?style=for-the-badge)
+
+**Rank Guide:** 🥇 Kage (85%+) · 🔴 Jonin (75-84%) · 🟣 Chunin (65-74%) · 🟢 Genin (below 65%)
+
+<br>
+
+### 🔥 Core Techniques
+
+| Jutsu | Chakra Level | Power | Rank |
+|:------|:-------------|:-----:|:----:|
+| **Python Programming** | 🟧🟧🟧🟧🟧🟧🟧🟧🟧⬛ | 90% | ![Kage](https://img.shields.io/badge/Kage%20S%20Rank-f5c518?style=flat-square) |
+| **Problem Solving** | 🟧🟧🟧🟧🟧🟧🟧🟧🟧⬛ | 90% | ![Kage](https://img.shields.io/badge/Kage%20S%20Rank-f5c518?style=flat-square) |
+| **Statistical Analysis** | 🟧🟧🟧🟧🟧🟧🟧🟧🟧⬛ | 85% | ![Kage](https://img.shields.io/badge/Kage%20S%20Rank-f5c518?style=flat-square) |
+| **Data Preprocessing & EDA** | 🟧🟧🟧🟧🟧🟧🟧🟧🟧⬛ | 85% | ![Kage](https://img.shields.io/badge/Kage%20S%20Rank-f5c518?style=flat-square) |
+
+### 🧠 Mind Arts (ML & AI)
+
+| Jutsu | Chakra Level | Power | Rank |
+|:------|:-------------|:-----:|:----:|
+| **Machine Learning** | 🟧🟧🟧🟧🟧🟧🟧🟧⬛⬛ | 80% | ![Jonin](https://img.shields.io/badge/Jonin%20A%20Rank-e63946?style=flat-square) |
+| **Deep Learning (CNNs)** | 🟧🟧🟧🟧🟧🟧🟧⬛⬛⬛ | 70% | ![Chunin](https://img.shields.io/badge/Chunin%20B%20Rank-7b2cbf?style=flat-square) |
+| **Generative AI** | 🟧🟧🟧🟧🟧🟧⬛⬛⬛⬛ | 60% | ![Genin](https://img.shields.io/badge/Genin%20C%20Rank-2a9d8f?style=flat-square) |
+
+### 📈 Data Jutsu (Analysis & Engineering)
+
+| Jutsu | Chakra Level | Power | Rank |
+|:------|:-------------|:-----:|:----:|
+| **Data Visualization** | 🟧🟧🟧🟧🟧🟧🟧🟧🟧⬛ | 85% | ![Kage](https://img.shields.io/badge/Kage%20S%20Rank-f5c518?style=flat-square) |
+| **Power BI & Excel** | 🟧🟧🟧🟧🟧🟧🟧🟧⬛⬛ | 80% | ![Jonin](https://img.shields.io/badge/Jonin%20A%20Rank-e63946?style=flat-square) |
+| **SQL & Databases** | 🟧🟧🟧🟧🟧🟧🟧🟧⬛⬛ | 75% | ![Jonin](https://img.shields.io/badge/Jonin%20A%20Rank-e63946?style=flat-square) |
+| **Data Engineering (ETL)** | 🟧🟧🟧🟧🟧🟧⬛⬛⬛⬛ | 55% | ![Genin](https://img.shields.io/badge/Genin%20C%20Rank-2a9d8f?style=flat-square) |
+
+### 🎒 Ninja Tools (Programming & Platforms)
+
+| Jutsu | Chakra Level | Power | Rank |
+|:------|:-------------|:-----:|:----:|
+| **Jupyter & Google Colab** | 🟧🟧🟧🟧🟧🟧🟧🟧🟧⬛ | 90% | ![Kage](https://img.shields.io/badge/Kage%20S%20Rank-f5c518?style=flat-square) |
+| **Git & GitHub** | 🟧🟧🟧🟧🟧🟧🟧🟧⬛⬛ | 75% | ![Jonin](https://img.shields.io/badge/Jonin%20A%20Rank-e63946?style=flat-square) |
+| **C++** | 🟧🟧🟧🟧🟧🟧🟧⬛⬛⬛ | 65% | ![Chunin](https://img.shields.io/badge/Chunin%20B%20Rank-7b2cbf?style=flat-square) |
+| **R Programming** | 🟧🟧🟧🟧🟧🟧⬛⬛⬛⬛ | 60% | ![Genin](https://img.shields.io/badge/Genin%20C%20Rank-2a9d8f?style=flat-square) |
+| **Web (HTML, CSS, JavaScript)** | 🟧🟧🟧🟧🟧🟧⬛⬛⬛⬛ | 60% | ![Genin](https://img.shields.io/badge/Genin%20C%20Rank-2a9d8f?style=flat-square) |
+
+<br>
+
+*"A shinobi never stops training."* ⚡ Every skill above is still leveling up.
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=80&section=footer)
+
+</div>
 
 ---
-
 ### 🚀 Featured Projects Showcase
 
 #### 🚢 Titanic Survival Classification
