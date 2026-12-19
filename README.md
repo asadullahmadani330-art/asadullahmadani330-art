@@ -10,19 +10,29 @@
 
 <br/><br/>
 
-<!-- Profile views + social badges -->
+<!-- Profile views + social badges + CV buttons -->
 <img src="https://komarev.com/ghpvc/?username=asadullahmadani330&label=Profile+Views&color=667eea&style=for-the-badge" alt="Profile Views"/>
 &nbsp;
 <a href="https://linkedin.com/in/sayed-asadullah-madani-098155267">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 &nbsp;
 <a href="mailto:asadullahmadani330@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Gmail-Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
 </a>
 &nbsp;
 <a href="https://wa.me/923091902628">
-  <img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+  <img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+</a>
+
+<br/><br/>
+
+<a href="https://drive.google.com/file/d/1CPOSeui6WgssT3N94Bukqx-1BUWQlgNk/view?usp=sharing">
+  <img src="https://img.shields.io/badge/View%20CV-Resume-FF6F00?style=for-the-badge&logo=googledrive&logoColor=white" alt="View CV"/>
+</a>
+&nbsp;
+<a href="https://drive.google.com/uc?export=download&id=1CPOSeui6WgssT3N94Bukqx-1BUWQlgNk">
+  <img src="https://img.shields.io/badge/Download%20CV-PDF-2ea44f?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download CV"/>
 </a>
 
 </div>
@@ -33,14 +43,13 @@
 
 ```python
 class SayedAsadullah:
-    name       = "Sayed Asadullah Madani"
-    location   = "Pakistan 🇵🇰"
-    role       = "Data scientist | Data Analyst | ML Engineer"
-    learning   = ["Machine Learning", "Data Science", "Agentic Ai"]
-    looking_for = "Collaborations on Data Science & ML projects"
-    contact    = "asadullahmadani330@gmail.com"
-    whatsapp   = "+92 3184153801"
-    fun_fact   = "I turn coffee ☕ into code and data into insights 📊"
+    name        = "Sayed Asadullah Madani"
+    location    = "Pakistan 🇵🇰"
+    role        = "Data Scientist | Data Analyst | ML Engineer"
+    learning    = ["Machine Learning", "Data Science", "Agentic AI"]
+    looking_for = "Internships & collaborations on Data Science & ML projects"
+    contact     = "asadullahmadani330@gmail.com"
+    fun_fact    = "I turn coffee ☕ into code and data into insights 📊"
 ```
 
 <img align="right" alt="Coding GIF" width="360" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
@@ -53,6 +62,9 @@ class SayedAsadullah:
 - 📫 Reach me at **asadullahmadani330@gmail.com**
 
 <br clear="right"/>
+
+---
+
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -113,8 +125,7 @@ class SayedAsadullah:
 
 </div>
 
-
-
+---
 
 ## 📊 Data Science & ML Expertise
 
@@ -175,6 +186,7 @@ class SayedAsadullah:
 </div>
 
 ---
+
 ### 🚀 Featured Projects Showcase
 
 <div align="center">
@@ -243,15 +255,16 @@ class SayedAsadullah:
 </div>
 
 ---
+
 ### 📊 Key Performance Metrics
 
 ```
-Projects Completed .............. 4+
-Average Model Accuracy ........... 88%
-Programming Languages ............ 5+
-Data Analysis Tools .............. 8+
-Lines of Code Written ........... 2000+
-ML Models Developed .............. 3+
+Featured Projects ............... 5
+ECG Images Classified ........... 54,613
+Models Benchmarked (ECG) ........ 6
+Best Model Accuracy (ECG) ....... 92.74%
+Programming Languages ........... 5+
+Data Analysis Tools ............. 8+
 ```
 
 ---
@@ -280,11 +293,29 @@ ML Models Developed .............. 3+
 
 ### 🏆 Certifications (Planned)
 
-- 📜 Google Data Analytics Professional Certificate *(Expected:  2026)*
-- 📜 Microsoft Certified: Data Analyst Associate *(Expected:  2026)*
-- 📜 Introduction to Data Science with Python | IBM *(Expected: 2025)*
-- 📜 Advanced SQL for Business Analytics | DataCamp *(Expected:  2025)*
+- 📜 Google Data Analytics Professional Certificate *(Planned)*
+- 📜 Microsoft Certified: Data Analyst Associate *(Planned)*
+- 📜 Introduction to Data Science with Python | IBM *(Planned)*
+- 📜 Advanced SQL for Business Analytics | DataCamp *(Planned)*
 - 📜 Python for Data Analysis | Udemy *(In Progress)*
+
+---
+
+## 📄 My CV
+
+<div align="center">
+
+<a href="https://drive.google.com/file/d/1CPOSeui6WgssT3N94Bukqx-1BUWQlgNk/view?usp=sharing">
+  <img src="https://img.shields.io/badge/View%20CV-Open%20in%20Browser-FF6F00?style=for-the-badge&logo=googledrive&logoColor=white" alt="View CV"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://drive.google.com/uc?export=download&id=1CPOSeui6WgssT3N94Bukqx-1BUWQlgNk">
+  <img src="https://img.shields.io/badge/Download%20CV-Instant%20Download-2ea44f?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download CV"/>
+</a>
+
+<br/><br/>
+
+<sub>📎 Opens in Google Drive · Download starts automatically</sub>
 
 </div>
 
@@ -306,6 +337,8 @@ ML Models Developed .............. 3+
 
 <img src="https://media.giphy.com/media/SvokzUsesR7QUarp2o/giphy.gif" width="400" alt="Development"/>
 
+</div>
+
 ---
 
 ## 💡 Data Transformation Pipeline
@@ -323,40 +356,12 @@ ML Models Developed .............. 3+
 ```
 🎯 Problem Definition → 📊 Data Collection → 🔧 Feature Engineering
            ↓                      ↓                      ↓
-    Understanding         Exploration              Selection
-    
-    ↓
-    
+    Understanding           Exploration              Selection
+                                  ↓
 🤖 Model Training → ✅ Validation → 📊 Evaluation → 🚀 Deployment
         ↓                 ↓              ↓                ↓
-    Algorithms      Cross-Val        Metrics          Production
+    Algorithms        Cross-Val        Metrics         Production
 ```
-
----
-
-## 📈 Analytics Dashboard
-
-<div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15px; margin: 30px 0;">
-
-<div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 20px; border-radius: 10px; color: white; text-align: center;">
-  <h4 style="margin: 0;">📊 Accuracy</h4>
-  <div style="font-size: 40px; font-weight: bold; margin: 10px 0;">88%</div>
-  <p style="margin: 0; font-size: 11px;">Average Performance</p>
-</div>
-
-<div style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); padding: 20px; border-radius: 10px; color: white; text-align: center;">
-  <h4 style="margin: 0;">💻 Code</h4>
-  <div style="font-size: 40px; font-weight: bold; margin: 10px 0;">10K+</div>
-  <p style="margin: 0; font-size: 11px;">Lines Written</p>
-</div>
-
-<div style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); padding: 20px; border-radius: 10px; color: white; text-align: center;">
-  <h4 style="margin: 0;">🎯 Impact</h4>
-  <div style="font-size: 40px; font-weight: bold; margin: 10px 0;">40%</div>
-  <p style="margin: 0; font-size: 11px;">Efficiency Gained</p>
-</div>
-
-</div>
 
 </div>
 
@@ -380,6 +385,10 @@ ML Models Developed .............. 3+
 &nbsp;
 <a href="https://wa.me/923091902628">
   <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+</a>
+&nbsp;
+<a href="https://drive.google.com/uc?export=download&id=1CPOSeui6WgssT3N94Bukqx-1BUWQlgNk">
+  <img src="https://img.shields.io/badge/Download%20CV-FF6F00?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download CV"/>
 </a>
 
 <br/><br/>
