@@ -177,38 +177,72 @@ class SayedAsadullah:
 ---
 ### 🚀 Featured Projects Showcase
 
-#### 🚢 Titanic Survival Classification
-**Type:** Classification Model | **Repo:** [GitHub](https://github.com/asadullahmadani330-art/Titanic-Survival-Classification)  
-**Tech Stack:** Python • Logistic Regression • Pandas • Scikit-Learn  
-**Highlights:** Data Cleaning ✓ | Feature Engineering ✓ | Model Evaluation ✓  
-**Description:** Predict Titanic passenger survival using machine learning algorithms. Exploratory data analysis, feature preprocessing, and logistic regression implementation for binary classification.
+<div align="center">
+
+![Mission Board](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=header&text=Mission%20Board&fontSize=34&fontColor=ffffff&animation=fadeIn)
+
+**5 missions completed** · ⭐ **1 flagship** · 🛠️ Python-powered
+
+</div>
+
+<br>
+
+| 🫀 **ECG ARRHYTHMIA CLASSIFICATION** &nbsp; ⭐ FLAGSHIP |
+|:--|
+| ![Rank](https://img.shields.io/badge/Mission-S%20Rank-f5c518?style=for-the-badge) ![Type](https://img.shields.io/badge/Type-Deep%20Learning%20%26%20Classical%20ML-e63946?style=for-the-badge) |
+| ![Images](https://img.shields.io/badge/ECG%20Images-54%2C613-ff6f00?style=flat-square) ![Classes](https://img.shields.io/badge/AAMI%20Classes-5-7b2cbf?style=flat-square) ![Models](https://img.shields.io/badge/Models%20Compared-6-2a9d8f?style=flat-square) ![Best](https://img.shields.io/badge/Best%20Accuracy-92.74%25-2ea44f?style=flat-square) ![F1](https://img.shields.io/badge/Macro%20F1-0.804-0969da?style=flat-square) |
+| **⚔️ Arsenal:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![CNN](https://img.shields.io/badge/Custom%20CNN-D00000?style=flat-square) ![MobileNetV2](https://img.shields.io/badge/MobileNetV2-FF6F00?style=flat-square) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white) |
+| **📜 Mission Report:** Classifies heartbeats rendered as images into five AAMI arrhythmia classes (N, S, V, F, Q). Benchmarks six models head to head: a custom CNN, MobileNetV2, a MobileNetV2 + SVM hybrid, Random Forest, SVM, and Logistic Regression. Random Forest came out on top with 92.74% accuracy and 0.804 macro F1. |
+| **✨ Highlights:** Transfer Learning ✓ \| Hybrid CNN + SVM ✓ \| Classical ML vs Deep Learning ✓ \| Research-Style Report ✓ |
+| [![View Repo](https://img.shields.io/badge/View%20Repo-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/asadullahmadani330-art/ECG-Arrhythmia-Classification) |
+
+<br>
+
+| 🚢 **TITANIC SURVIVAL CLASSIFICATION** |
+|:--|
+| ![Rank](https://img.shields.io/badge/Mission-B%20Rank-7b2cbf?style=for-the-badge) ![Type](https://img.shields.io/badge/Type-Classification%20Model-e63946?style=for-the-badge) |
+| **⚔️ Arsenal:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Logistic Regression](https://img.shields.io/badge/Logistic%20Regression-2a9d8f?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) |
+| **📜 Mission Report:** Predict Titanic passenger survival using machine learning algorithms. Exploratory data analysis, feature preprocessing, and logistic regression implementation for binary classification. |
+| **✨ Highlights:** Data Cleaning ✓ \| Feature Engineering ✓ \| Model Evaluation ✓ |
+| [![View Repo](https://img.shields.io/badge/View%20Repo-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/asadullahmadani330-art/Titanic-Survival-Classification) |
+
+<br>
+
+| 📈 **STOCK PRICE PREDICTION** |
+|:--|
+| ![Rank](https://img.shields.io/badge/Mission-A%20Rank-e63946?style=for-the-badge) ![Type](https://img.shields.io/badge/Type-Time%20Series%20Forecasting-e63946?style=for-the-badge) |
+| **⚔️ Arsenal:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Data Analysis](https://img.shields.io/badge/Data%20Analysis-2a9d8f?style=flat-square) ![Statistical Modeling](https://img.shields.io/badge/Statistical%20Modeling-7b2cbf?style=flat-square) |
+| **📜 Mission Report:** Build predictive models to forecast stock prices using historical data. Includes trend analysis, technical indicators, and machine learning approaches for financial prediction. |
+| **✨ Highlights:** Time Series Analysis ✓ \| Forecasting Models ✓ \| Data Visualization ✓ |
+| [![View Repo](https://img.shields.io/badge/View%20Repo-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/asadullahmadani330-art/Stock-Price-Prediction) |
+
+<br>
+
+| 👥 **CUSTOMER SEGMENTATION** |
+|:--|
+| ![Rank](https://img.shields.io/badge/Mission-A%20Rank-e63946?style=for-the-badge) ![Type](https://img.shields.io/badge/Type-Clustering%20Analysis-e63946?style=for-the-badge) |
+| **⚔️ Arsenal:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![KMeans](https://img.shields.io/badge/KMeans%20Clustering-ff6f00?style=flat-square) ![Data Analytics](https://img.shields.io/badge/Data%20Analytics-2a9d8f?style=flat-square) |
+| **📜 Mission Report:** Customer segmentation project using KMeans clustering. Identifies customer groups based on purchasing behavior and demographics for targeted marketing strategies. |
+| **✨ Highlights:** KMeans Algorithm ✓ \| Cluster Analysis ✓ \| Business Insights ✓ |
+| [![View Repo](https://img.shields.io/badge/View%20Repo-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/asadullahmadani330-art/Customer-Segmentation) |
+
+<br>
+
+| 🎬 **MOVIE RATING PREDICTION** |
+|:--|
+| ![Rank](https://img.shields.io/badge/Mission-A%20Rank-e63946?style=for-the-badge) ![Type](https://img.shields.io/badge/Type-Prediction%20Model-e63946?style=for-the-badge) |
+| **⚔️ Arsenal:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Regression](https://img.shields.io/badge/Regression%20Analysis-2a9d8f?style=flat-square) ![Data Mining](https://img.shields.io/badge/Data%20Mining-7b2cbf?style=flat-square) |
+| **📜 Mission Report:** Predict movie ratings using machine learning. Analyzes movie features, reviews, and metadata to build accurate rating prediction models for recommendation systems. |
+| **✨ Highlights:** Feature Engineering ✓ \| Regression Models ✓ \| Performance Evaluation ✓ |
+| [![View Repo](https://img.shields.io/badge/View%20Repo-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/asadullahmadani330-art/Movie-Rating-Prediction) |
+
+<div align="center">
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=70&section=footer)
+
+</div>
 
 ---
-
-#### 📈 Stock Price Prediction
-**Type:** Time Series Forecasting | **Repo:** [GitHub](https://github.com/asadullahmadani330-art/Stock-Price-Prediction)  
-**Tech Stack:** Python • Data Analysis • Statistical Modeling  
-**Highlights:** Time Series Analysis ✓ | Forecasting Models ✓ | Data Visualization ✓  
-**Description:** Build predictive models to forecast stock prices using historical data. Includes trend analysis, technical indicators, and machine learning approaches for financial prediction.
-
----
-
-#### 👥 Customer Segmentation
-**Type:** Clustering Analysis | **Repo:** [GitHub](https://github.com/asadullahmadani330-art/Customer-Segmentation)  
-**Tech Stack:** Python • KMeans Clustering • Data Analytics  
-**Highlights:** KMeans Algorithm ✓ | Cluster Analysis ✓ | Business Insights ✓  
-**Description:** Customer segmentation project using KMeans clustering. Identifies customer groups based on purchasing behavior and demographics for targeted marketing strategies.
-
----
-
-#### 🎬 Movie Rating Prediction
-**Type:** Prediction Model | **Repo:** [GitHub](https://github.com/asadullahmadani330-art/Movie-Rating-Prediction)  
-**Tech Stack:** Python • Regression Analysis • Data Mining  
-**Highlights:** Feature Engineering ✓ | Regression Models ✓ | Performance Evaluation ✓  
-**Description:** Predict movie ratings using machine learning. Analyzes movie features, reviews, and metadata to build accurate rating prediction models for recommendation systems.
-
----
-
 ### 📊 Key Performance Metrics
 
 ```
